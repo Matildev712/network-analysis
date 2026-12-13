@@ -4,7 +4,7 @@ Analysing who talked to whom at a party, and comparing this real social network 
 
 > Network Analysis · BSc in Data Science, ISCTE · 2025/26 · Group project (Beatriz Teixeira, Inês Reis, Leonor Neves and Matilde Valadas)
 >
-> **My contribution:** _to be added_
+> **My contribution:** wrote most of the code: network metrics, k-core decomposition and the Barabási–Albert simulations.
 
 ## Part I: The party network
 Undirected network where nodes are guests and links are direct interactions. We computed density, degree distribution and heterogeneity, clustering coefficient, average distance, assortativity and k-core decomposition, and visualised the network with a Fruchterman–Reingold layout.
